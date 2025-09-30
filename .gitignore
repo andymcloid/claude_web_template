@@ -61,6 +61,13 @@ build/
 dist/
 out/
 
+# Tailwind CSS output
+public/css/styles.css
+
+# Database files
+*.sqlite
+*.db
+
 # IDE and editor files
 .vscode/
 .idea/

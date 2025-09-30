@@ -14,9 +14,9 @@ ALWAYS:
   modules: ES
   context7: auto
   env: .env
-  css: component-files
+  css: tailwind
 
-STACK: [node18+, express, sqlite, webawesome-free, dotenv]
+STACK: [node18+, express, sqlite, tailwindcss, webawesome-free, dotenv]
 
 WORKFLOW:
   user_starts_apps: true
@@ -24,7 +24,8 @@ WORKFLOW:
   no_port_conflicts: true
   
 STRUCTURE:
-  components: "kebab-case/component.js+component.css"
+  components: "kebab-case/component.js"
+  styles: "tailwind-classes"
   no_typescript_files: true
   single_entry_point: "server.js"
 
@@ -43,6 +44,12 @@ Compressed YAML docs in `docs/` folder - only read if needed
 ## 🎯 Project-Specific Notes
 
 <!-- Add project-specific configuration, API endpoints, or special requirements here -->
+
+### Tailwind CSS Setup
+- Use Tailwind CSS utility classes for all styling
+- Configure in `tailwind.config.js`
+- Include via `@tailwind` directives in main CSS file
+- Build process handles CSS compilation
 
 ### Development Commands
 ```bash
